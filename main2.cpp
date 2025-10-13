@@ -1,6 +1,7 @@
 #include <iostream>
 #include <cmath>   // для pow()
 
+
 using namespace std;
 
 int main() {
